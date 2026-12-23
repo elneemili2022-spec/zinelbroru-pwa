@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">ZinElbrouru</title>
+  <desc id="desc">Emerald sports disc with a luminous shield and a white football.</desc>
+  <defs>
+    <radialGradient id="background" cx=".48" cy=".35" r=".8">
+      <stop offset="0" stop-color="#183f3a"/>
+      <stop offset=".63" stop-color="#0b262b"/>
+      <stop offset="1" stop-color="#05171d"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#d3f6cb"/>
+      <stop offset=".29" stop-color="#69cda9"/>
+      <stop offset=".7" stop-color="#246c5c"/>
+      <stop offset="1" stop-color="#83dfb0"/>
+    </linearGradient>
+    <radialGradient id="disc" cx=".39" cy=".26" r=".78">
+      <stop offset="0" stop-color="#245d49"/>
+      <stop offset=".66" stop-color="#123e36"/>
+      <stop offset="1" stop-color="#09252a"/>
+    </radialGradient>
+    <linearGradient id="shield" x1=".18" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#326c4e"/>
+      <stop offset=".53" stop-color="#123d32"/>
+      <stop offset="1" stop-color="#0a292b"/>
+    </linearGradient>
+    <radialGradient id="ball" cx=".32" cy=".22" r=".87">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".64" stop-color="#eaf0ed"/>
+      <stop offset="1" stop-color="#9db6b1"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#284342"/>
+      <stop offset="1" stop-color="#102329"/>
+    </linearGradient>
+    <clipPath id="ballClip"><circle cx="256" cy="237" r="86"/></clipPath>
+    <clipPath id="shieldClip"><path d="M256 108C220 129 180 135 149 138V231C149 306 190 359 256 395C322 359 363 306 363 231V138C332 135 292 129 256 108Z"/></clipPath>
+  </defs>
+  <!-- Full-bleed background: safe under circular and rounded adaptive masks. -->
+  <rect width="512" height="512" fill="url(#background)"/>
+  <circle cx="256" cy="259" r="198" fill="none" stroke="#72d7a0" stroke-opacity=".075" stroke-width="2"/>
+  <circle cx="256" cy="262" r="188" fill="#041217" opacity=".62"/>
+  <circle cx="256" cy="252" r="184" fill="url(#disc)" stroke="#0a1d22" stroke-width="9"/>
+  <circle cx="256" cy="252" r="181" fill="none" stroke="url(#ring)" stroke-width="6"/>
+  <circle cx="256" cy="252" r="168" fill="none" stroke="#73b496" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M93 248a163 163 0 0 1 109-151M311 407a163 163 0 0 0 102-113" fill="none" stroke="#aef2bc" stroke-opacity=".72" stroke-width="4" stroke-linecap="round"/>
+  <path d="M256 115C220 136 179 138 148 146V239C148 314 192 367 256 400C320 367 364 314 364 239V146C333 138 292 136 256 115Z" fill="#03191e" opacity=".58"/>
+  <path d="M256 108C220 129 180 135 149 138V231C149 306 190 359 256 395C322 359 363 306 363 231V138C332 135 292 129 256 108Z" fill="url(#shield)" stroke="#9de9b1" stroke-width="5" stroke-linejoin="round"/>
+  <g clip-path="url(#shieldClip)">
+    <path d="M256 117V387H369V110Z" fill="#051c25" opacity=".21"/>
+    <path d="M147 180L265 106H345L150 235ZM160 279L355 148L369 196L190 321Z" fill="#c1efb3" opacity=".045"/>
+    <path d="M256 123C220 144 189 147 162 150V231C162 298 199 345 256 378C313 345 350 298 350 231V150C323 147 292 144 256 123Z" fill="none" stroke="#7bcda1" stroke-opacity=".38" stroke-width="2"/>
+  </g>
+  <ellipse cx="256" cy="326" rx="76" ry="12" fill="#031f25" opacity=".5"/>
+  <circle cx="256" cy="239" r="93" fill="#0b232b" stroke="#78bd99" stroke-width="2"/>
+  <circle cx="256" cy="237" r="86" fill="url(#ball)" stroke="#d6e3dc" stroke-width="2"/>
+  <g clip-path="url(#ballClip)">
+    <g stroke="#8ca4a2" stroke-width="3" fill="none" stroke-linejoin="round">
+      <path d="M256 207L256 179M283 226L312 210M274 257L299 287M238 257L213 287M229 226L200 210"/>
+      <path d="M194 210L172 248L209 285M318 210L340 248L303 285M213 287L256 319L299 287M256 179L216 159M256 179L296 159"/>
+    </g>
+    <g fill="url(#panel)" stroke="#183436" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M256 207L283 226L274 257L238 257L229 226Z"/>
+      <path d="M229 149L282 149L283 167L256 185L229 168Z"/>
+      <path d="M326 176L350 202L337 229L311 225L299 203Z"/>
+      <path d="M186 176L162 202L175 229L201 225L213 203Z"/>
+      <path d="M330 260L348 287L320 322L292 314L290 282Z"/>
+      <path d="M182 260L164 287L192 322L220 314L222 282Z"/>
+      <path d="M237 316L256 301L275 316L278 344H234Z"/>
+    </g>
+    <path d="M185 195Q203 169 239 158" fill="none" stroke="#fff" stroke-opacity=".58" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <circle cx="256" cy="237" r="85" fill="none" stroke="#eff6ef" stroke-opacity=".75" stroke-width="2"/>
+  <path d="M229 352L256 366L283 352" fill="none" stroke="#a2e6b1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
